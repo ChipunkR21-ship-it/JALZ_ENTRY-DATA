@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entry Data Siswa Baru - SMKN 1 Purbalingga</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f1f5f9;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #005f73;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    form {
+      background: white;
+      max-width: 600px;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      background: #005f73;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0a9396;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Entry Data Siswa Baru</h1>
+    <h2>SMKN 1 Purbalingga</h2>
+  </header>
+
+  <form id="formSiswa">
+    <label for="nama">Nama Lengkap</label>
+    <input type="text" id="nama" name="nama" required>
+
+    <label for="nisn">NISN</label>
+    <input type="text" id="nisn" name="nisn" required>
+
+    <label for="jk">Jenis Kelamin</label>
+    <select id="jk" name="jk" required>
+      <option value="">-- Pilih --</option>
+      <option value="Laki-laki">Laki-laki</option>
+      <option value="Perempuan">Perempuan</option>
+    </select>
+
+    <label for="ttl">Tempat, Tanggal Lahir</label>
+    <input type="text" id="ttl" name="ttl" placeholder="Purbalingga, 01 Januari 2008" required>
+
+    <label for="alamat">Alamat</label>
+    <textarea id="alamat" name="alamat" rows="3" required></textarea>
+
+    <label for="jurusan">Jurusan Pilihan</label>
+    <select id="jurusan" name="jurusan" required>
+      <option value="">-- Pilih Jurusan --</option>
+      <option value="TKJ">Teknik Komputer dan Jaringan</option>
+      <option value="RPL">Rekayasa Perangkat Lunak</option>
+      <option value="TP">Teknik Pemesinan</option>
+      <option value="AP">Administrasi Perkantoran</option>
+      <option value="AKL">Akuntansi Keuangan Lembaga</option>
+    </select>
+
+    <button type="submit">Kirim Data</button>
+  </form>
+
+  <script>
+    document.getElementById("formSiswa").addEventListener("submit", function(e){
+      e.preventDefault();
+      alert("Data berhasil dikirim! (contoh simulasi, belum tersimpan ke database)");
+    });
+  </script>
+</body>
+</html>
